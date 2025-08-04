@@ -36,3 +36,75 @@
     transform: rotate(360deg);
   }
 }
+
+/* Features Section Custom Style */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin: 100px auto; /* tăng margin trên dưới */
+  max-width: 900px;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 180px;
+  justify-content: center;
+}
+
+/* Stats Section Custom Style */
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 60px 0; /* tăng margin trên dưới */
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-icon {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 18px;
+  color: #555;
+}
+
+/* CTA Section Custom Style */
+.cta-section {
+  margin: 60px 0 0 0; /* thêm margin trên cho CTA section */
+}
+
+.exam-card {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+}
+
+.exam-card .MuiCardContent-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.exam-card .mt-auto {
+  margin-top: auto !important;
+}

@@ -1,0 +1,2482 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "email": "admin@example.com",
+      "fullName": "Administrator"
+    },
+    {
+      "id": "2",
+      "username": "user1",
+      "password": "user123",
+      "role": "user",
+      "email": "user1@example.com",
+      "fullName": "Nguyễn Văn A"
+    },
+    {
+      "id": "1752569962582",
+      "username": "tung",
+      "password": "123",
+      "email": "quangtung@gmail.com",
+      "fullName": "Nguyễn Tùng",
+      "role": "user",
+      "createdAt": "2025-07-15T08:59:22.582Z"
+    },
+    {
+      "id": "1752734961003",
+      "username": "quang",
+      "password": "123456",
+      "email": "quang@gmail.com",
+      "fullName": "Nguyễn Quang",
+      "role": "user",
+      "createdAt": "2025-07-17T06:49:21.003Z"
+    },
+    {
+      "id": "1752735423844",
+      "username": "dung",
+      "password": "123",
+      "email": "dung@gmail.com",
+      "fullName": "nguyễn dũng",
+      "role": "user",
+      "createdAt": "2025-07-17T06:57:03.844Z"
+    },
+    {
+      "id": "1752811662714",
+      "username": "hung",
+      "password": "123456",
+      "email": "hung@gmail.com",
+      "fullName": "Trần Hùng",
+      "role": "user",
+      "createdAt": "2025-07-18T04:07:42.714Z"
+    },
+    {
+      "id": "1752812432840",
+      "username": "linhth12",
+      "password": "linh",
+      "email": "linh@gmail.com",
+      "fullName": "Trần Linh",
+      "role": "user",
+      "createdAt": "2025-07-18T04:20:32.840Z"
+    }
+  ],
+  "exams": [
+    {
+      "title": "Đề thi tiếng Anh số 1",
+      "description": "Đề thi tiếng anh số 1đề dễ\n",
+      "duration": 30,
+      "questions": [
+        "q-001",
+        "q-002",
+        "q-003",
+        "q-004",
+        "q-005",
+        "q-006",
+        "q-007",
+        "q-008"
+      ],
+      "updatedAt": "2025-07-18T07:55:41.155Z",
+      "id": "exam-001",
+      "level": "easy"
+    },
+    {
+      "title": "Đề thi tiếng Anh số 2",
+      "description": "Đề thi dễ",
+      "duration": 45,
+      "questions": [
+        "q-006",
+        "q-007",
+        "q-008",
+        "q-009",
+        "q-010",
+        "q-011",
+        "q-012",
+        "q-001"
+      ],
+      "updatedAt": "2025-07-18T04:14:59.394Z",
+      "id": "exam-002",
+      "level": "easy"
+    },
+    {
+      "title": "Đề thi tiếng Anh số 3",
+      "description": "Đề thi dành khó",
+      "duration": 60,
+      "questions": [
+        "q-013",
+        "q-014",
+        "q-015",
+        "q-016",
+        "q-017",
+        "q-018",
+        "q-019",
+        "q-020"
+      ],
+      "updatedAt": "2025-07-18T04:15:09.547Z",
+      "id": "exam-003",
+      "level": "medium"
+    },
+    {
+      "id": "ac10",
+      "title": "Đề thi số 4",
+      "description": "Đề thi ôn luyện Tiếng Anh ",
+      "duration": 30,
+      "questions": [
+        "q-001",
+        "q-002",
+        "q-003",
+        "q-004",
+        "q-005",
+        "q-006",
+        "q-007",
+        "q-008",
+        "q-009",
+        "q-010",
+        "q-011",
+        "q-012",
+        "q-013",
+        "q-014",
+        "q-015",
+        "q-017",
+        "q-016",
+        "q-018",
+        "q-019",
+        "q-020"
+      ],
+      "updatedAt": "2025-07-16T03:38:56.144Z",
+      "createdAt": "2025-07-16T03:38:56.144Z",
+      "level": "medium"
+    },
+    {
+      "title": "Đề thi số 5",
+      "description": "Đề thi tiếng anh số 5",
+      "duration": 1,
+      "questions": [
+        "q-015",
+        "q-001",
+        "q-005",
+        "q-004",
+        "q-003",
+        "q-002",
+        "1186",
+        "6efd",
+        "q-019",
+        "q-018",
+        "q-017",
+        "q-006",
+        "q-007",
+        "q-008",
+        "q-009"
+      ],
+      "updatedAt": "2025-07-17T13:39:46.612Z",
+      "id": "50e9",
+      "level": "medium"
+    },
+    {
+      "title": "Đề Thi số 6 ",
+      "description": "Đề thi nâng cao",
+      "duration": 19,
+      "questions": [
+        "q-040",
+        "q-039",
+        "q-038",
+        "q-037",
+        "q-036",
+        "q-035",
+        "q-034",
+        "q-032",
+        "q-033",
+        "q-031"
+      ],
+      "updatedAt": "2025-07-18T04:01:09.134Z",
+      "id": "68c2",
+      "level": "hard"
+    },
+    {
+      "title": "Đề thi số 7",
+      "description": "đề thi nâng cao ",
+      "duration": 30,
+      "questions": [
+        "q-005",
+        "q-006",
+        "q-008",
+        "q-038",
+        "q-037",
+        "q-035",
+        "q-036",
+        "q-034",
+        "q-032",
+        "q-033"
+      ],
+      "updatedAt": "2025-07-18T04:01:17.599Z",
+      "id": "589e",
+      "level": "hard"
+    },
+    {
+      "id": "1287",
+      "title": "đề thi số 8",
+      "description": "đề thi nâng cao",
+      "duration": 30,
+      "questions": [
+        "q-040",
+        "q-039",
+        "q-038",
+        "q-037",
+        "q-036",
+        "q-035",
+        "q-034",
+        "q-033",
+        "q-032",
+        "q-031"
+      ],
+      "updatedAt": "2025-07-18T04:08:23.345Z",
+      "createdAt": "2025-07-18T04:08:23.345Z",
+      "level": "hard"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-001",
+      "content": "She ___ to school every day.",
+      "options": [
+        {
+          "content": "go",
+          "isAnswer": "false"
+        },
+        {
+          "content": "goes",
+          "isAnswer": "true"
+        },
+        {
+          "content": "went",
+          "isAnswer": "false"
+        },
+        {
+          "content": "gone",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Chủ ngữ 'she' ngôi thứ 3 số ít nên dùng 'goes'"
+    },
+    {
+      "id": "q-002",
+      "content": "They ___ football yesterday.",
+      "options": [
+        {
+          "content": "play",
+          "isAnswer": "false"
+        },
+        {
+          "content": "plays",
+          "isAnswer": "false"
+        },
+        {
+          "content": "played",
+          "isAnswer": "true"
+        },
+        {
+          "content": "playing",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Hành động trong quá khứ nên dùng quá khứ đơn 'played'"
+    },
+    {
+      "id": "q-003",
+      "content": "What ___ your name?",
+      "options": [
+        {
+          "content": "is",
+          "isAnswer": "true"
+        },
+        {
+          "content": "are",
+          "isAnswer": "false"
+        },
+        {
+          "content": "am",
+          "isAnswer": "false"
+        },
+        {
+          "content": "be",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Câu hỏi với 'what' dùng 'is' cho ngôi thứ 3 số ít"
+    },
+    {
+      "id": "q-004",
+      "content": "I ___ a student.",
+      "options": [
+        {
+          "content": "am",
+          "isAnswer": "true"
+        },
+        {
+          "content": "is",
+          "isAnswer": "false"
+        },
+        {
+          "content": "are",
+          "isAnswer": "false"
+        },
+        {
+          "content": "be",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Chủ ngữ 'I' dùng 'am'"
+    },
+    {
+      "id": "q-005",
+      "content": "The sun ___ in the east.",
+      "options": [
+        {
+          "content": "rise",
+          "isAnswer": "false"
+        },
+        {
+          "content": "rises",
+          "isAnswer": "true"
+        },
+        {
+          "content": "rising",
+          "isAnswer": "false"
+        },
+        {
+          "content": "risen",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Chủ ngữ 'the sun' ngôi thứ 3 số ít nên dùng 'rises'"
+    },
+    {
+      "id": "q-006",
+      "content": "She has been ___ English for 5 years.",
+      "options": [
+        {
+          "content": "study",
+          "isAnswer": "false"
+        },
+        {
+          "content": "studying",
+          "isAnswer": "true"
+        },
+        {
+          "content": "studied",
+          "isAnswer": "false"
+        },
+        {
+          "content": "studies",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Sau 'has been' dùng V-ing (present perfect continuous)"
+    },
+    {
+      "id": "q-007",
+      "content": "If it rains tomorrow, I ___ at home.",
+      "options": [
+        {
+          "content": "stay",
+          "isAnswer": "false"
+        },
+        {
+          "content": "will stay",
+          "isAnswer": "true"
+        },
+        {
+          "content": "stayed",
+          "isAnswer": "false"
+        },
+        {
+          "content": "staying",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Câu điều kiện loại 1: If + present simple, will + V"
+    },
+    {
+      "id": "q-008",
+      "content": "The book ___ on the table belongs to me.",
+      "options": [
+        {
+          "content": "lying",
+          "isAnswer": "true"
+        },
+        {
+          "content": "lies",
+          "isAnswer": "false"
+        },
+        {
+          "content": "lie",
+          "isAnswer": "false"
+        },
+        {
+          "content": "laid",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Dùng present participle 'lying' để rút gọn mệnh đề quan hệ"
+    },
+    {
+      "id": "q-009",
+      "content": "He ___ his homework before he went to bed.",
+      "options": [
+        {
+          "content": "finish",
+          "isAnswer": "false"
+        },
+        {
+          "content": "finished",
+          "isAnswer": "false"
+        },
+        {
+          "content": "had finished",
+          "isAnswer": "true"
+        },
+        {
+          "content": "has finished",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Hành động hoàn thành trước một hành động khác trong quá khứ dùng past perfect"
+    },
+    {
+      "id": "q-010",
+      "content": "Would you like ___ coffee?",
+      "options": [
+        {
+          "content": "a",
+          "isAnswer": "false"
+        },
+        {
+          "content": "an",
+          "isAnswer": "false"
+        },
+        {
+          "content": "some",
+          "isAnswer": "true"
+        },
+        {
+          "content": "any",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Trong câu mời, dùng 'some' thay vì 'any'"
+    },
+    {
+      "id": "q-011",
+      "content": "The weather is ___ today than yesterday.",
+      "options": [
+        {
+          "content": "good",
+          "isAnswer": "false"
+        },
+        {
+          "content": "better",
+          "isAnswer": "true"
+        },
+        {
+          "content": "best",
+          "isAnswer": "false"
+        },
+        {
+          "content": "more good",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "So sánh hơn của 'good' là 'better'"
+    },
+    {
+      "id": "q-012",
+      "content": "She ___ to the cinema last weekend.",
+      "options": [
+        {
+          "content": "go",
+          "isAnswer": "false"
+        },
+        {
+          "content": "goes",
+          "isAnswer": "false"
+        },
+        {
+          "content": "went",
+          "isAnswer": "true"
+        },
+        {
+          "content": "gone",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Thời gian 'last weekend' chỉ quá khứ nên dùng 'went'"
+    },
+    {
+      "id": "q-013",
+      "content": "By the time I arrived, the meeting ___.",
+      "options": [
+        {
+          "content": "start",
+          "isAnswer": "false"
+        },
+        {
+          "content": "started",
+          "isAnswer": "false"
+        },
+        {
+          "content": "had started",
+          "isAnswer": "true"
+        },
+        {
+          "content": "has started",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Hành động xảy ra trước một thời điểm trong quá khứ dùng past perfect"
+    },
+    {
+      "id": "q-014",
+      "content": "I wish I ___ speak French fluently.",
+      "options": [
+        {
+          "content": "can",
+          "isAnswer": "false"
+        },
+        {
+          "content": "could",
+          "isAnswer": "true"
+        },
+        {
+          "content": "will",
+          "isAnswer": "false"
+        },
+        {
+          "content": "would",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Sau 'wish' dùng 'could' để diễn tả ước muốn không thể thực hiện"
+    },
+    {
+      "id": "q-015",
+      "content": "The company ___ by John Smith in 1990.",
+      "options": [
+        {
+          "content": "found",
+          "isAnswer": "false"
+        },
+        {
+          "content": "was found",
+          "isAnswer": "false"
+        },
+        {
+          "content": "was founded",
+          "isAnswer": "true"
+        },
+        {
+          "content": "founded",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "medium",
+      "explanation": "Công ty được thành lập (passive voice) nên dùng 'was founded'"
+    },
+    {
+      "id": "q-016",
+      "content": "She insisted ___ the truth.",
+      "options": [
+        {
+          "content": "on telling",
+          "isAnswer": "true"
+        },
+        {
+          "content": "to tell",
+          "isAnswer": "false"
+        },
+        {
+          "content": "telling",
+          "isAnswer": "false"
+        },
+        {
+          "content": "tell",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Sau 'insist' dùng 'on + V-ing'"
+    },
+    {
+      "id": "q-017",
+      "content": "The more you practice, ___ you become.",
+      "options": [
+        {
+          "content": "the better",
+          "isAnswer": "true"
+        },
+        {
+          "content": "better",
+          "isAnswer": "false"
+        },
+        {
+          "content": "the best",
+          "isAnswer": "false"
+        },
+        {
+          "content": "best",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Cấu trúc so sánh kép: The more..., the better..."
+    },
+    {
+      "id": "q-018",
+      "content": "It's high time you ___ studying for the exam.",
+      "options": [
+        {
+          "content": "start",
+          "isAnswer": "false"
+        },
+        {
+          "content": "started",
+          "isAnswer": "true"
+        },
+        {
+          "content": "will start",
+          "isAnswer": "false"
+        },
+        {
+          "content": "have started",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Sau 'it's high time' dùng past simple"
+    },
+    {
+      "id": "q-019",
+      "content": "The book ___ I bought yesterday is very interesting.",
+      "options": [
+        {
+          "content": "which",
+          "isAnswer": "true"
+        },
+        {
+          "content": "what",
+          "isAnswer": "false"
+        },
+        {
+          "content": "where",
+          "isAnswer": "false"
+        },
+        {
+          "content": "when",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Dùng 'which' để thay thế cho danh từ 'book' trong mệnh đề quan hệ"
+    },
+    {
+      "id": "q-020",
+      "content": "No sooner ___ I arrived home than it started to rain.",
+      "options": [
+        {
+          "content": "had",
+          "isAnswer": "true"
+        },
+        {
+          "content": "have",
+          "isAnswer": "false"
+        },
+        {
+          "content": "did",
+          "isAnswer": "false"
+        },
+        {
+          "content": "do",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Cấu trúc 'No sooner had... than...' diễn tả hai hành động xảy ra liên tiếp"
+    },
+    {
+      "id": "6efd",
+      "content": "She __ to the market every Sunday",
+      "options": [
+        {
+          "content": "go",
+          "isAnswer": "false"
+        },
+        {
+          "content": "goes",
+          "isAnswer": "true"
+        },
+        {
+          "content": "went",
+          "isAnswer": "false"
+        },
+        {
+          "content": "gone",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Chủ ngữ “She” là ngôi thứ 3 số ít nên động từ phải thêm “-es”."
+    },
+    {
+      "id": "1186",
+      "content": "What is the capital of France?",
+      "options": [
+        {
+          "content": "Berlin",
+          "isAnswer": "false"
+        },
+        {
+          "content": "HaNoi",
+          "isAnswer": "false"
+        },
+        {
+          "content": "Paris",
+          "isAnswer": "true"
+        },
+        {
+          "content": "Rome",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Paris is the capital city of France."
+    },
+    {
+      "id": "q-021",
+      "content": "If I ___ enough money, I would travel around the world.",
+      "options": [
+        {
+          "content": "have",
+          "isAnswer": "false"
+        },
+        {
+          "content": "had",
+          "isAnswer": "true"
+        },
+        {
+          "content": "will have",
+          "isAnswer": "false"
+        },
+        {
+          "content": "has",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Câu điều kiện loại 2: If + past simple, would + V. 'had' là quá khứ của 'have'."
+    },
+    {
+      "id": "q-022",
+      "content": "He didn't go to the party, ___ he?",
+      "options": [
+        {
+          "content": "did",
+          "isAnswer": "true"
+        },
+        {
+          "content": "does",
+          "isAnswer": "false"
+        },
+        {
+          "content": "didn't",
+          "isAnswer": "false"
+        },
+        {
+          "content": "wasn't",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Câu hỏi đuôi: phủ định ở mệnh đề chính thì đuôi là khẳng định."
+    },
+    {
+      "id": "q-023",
+      "content": "She asked me where ___ from.",
+      "options": [
+        {
+          "content": "am I",
+          "isAnswer": "false"
+        },
+        {
+          "content": "I am",
+          "isAnswer": "false"
+        },
+        {
+          "content": "was I",
+          "isAnswer": "false"
+        },
+        {
+          "content": "I was",
+          "isAnswer": "true"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Câu gián tiếp: where + S + V."
+    },
+    {
+      "id": "q-024",
+      "content": "The car ___ by my father is very old.",
+      "options": [
+        {
+          "content": "drives",
+          "isAnswer": "false"
+        },
+        {
+          "content": "driven",
+          "isAnswer": "true"
+        },
+        {
+          "content": "drove",
+          "isAnswer": "false"
+        },
+        {
+          "content": "driving",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Mệnh đề quan hệ rút gọn bị động dùng V3/ed: 'driven'."
+    },
+    {
+      "id": "q-025",
+      "content": "He is not ___ to lift this box.",
+      "options": [
+        {
+          "content": "enough strong",
+          "isAnswer": "false"
+        },
+        {
+          "content": "strong enough",
+          "isAnswer": "true"
+        },
+        {
+          "content": "too strong",
+          "isAnswer": "false"
+        },
+        {
+          "content": "so strong",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Cấu trúc: adj + enough (đủ ... để)."
+    },
+    {
+      "id": "q-026",
+      "content": "I have lived in this city ___ 2010.",
+      "options": [
+        {
+          "content": "for",
+          "isAnswer": "false"
+        },
+        {
+          "content": "since",
+          "isAnswer": "true"
+        },
+        {
+          "content": "from",
+          "isAnswer": "false"
+        },
+        {
+          "content": "in",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "hard",
+      "explanation": "Since + mốc thời gian (2010)."
+    },
+    {
+      "id": "q-027",
+      "content": "She prefers tea ___ coffee.",
+      "options": [
+        {
+          "content": "than",
+          "isAnswer": "false"
+        },
+        {
+          "content": "to",
+          "isAnswer": "true"
+        },
+        {
+          "content": "over",
+          "isAnswer": "false"
+        },
+        {
+          "content": "with",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Prefer A to B: thích A hơn B."
+    },
+    {
+      "id": "q-028",
+      "content": "The man ___ lives next door is a doctor.",
+      "options": [
+        {
+          "content": "which",
+          "isAnswer": "false"
+        },
+        {
+          "content": "who",
+          "isAnswer": "true"
+        },
+        {
+          "content": "whom",
+          "isAnswer": "false"
+        },
+        {
+          "content": "whose",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "'Who' dùng cho người làm chủ ngữ trong mệnh đề quan hệ."
+    },
+    {
+      "id": "q-029",
+      "content": "She didn't go to school yesterday, ___?",
+      "options": [
+        {
+          "content": "did she",
+          "isAnswer": "true"
+        },
+        {
+          "content": "does she",
+          "isAnswer": "false"
+        },
+        {
+          "content": "didn't she",
+          "isAnswer": "false"
+        },
+        {
+          "content": "was she",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Câu hỏi đuôi: phủ định ở mệnh đề chính thì đuôi là khẳng định."
+    },
+    {
+      "id": "q-030",
+      "content": "He is the ___ student in the class.",
+      "options": [
+        {
+          "content": "good",
+          "isAnswer": "false"
+        },
+        {
+          "content": "better",
+          "isAnswer": "false"
+        },
+        {
+          "content": "best",
+          "isAnswer": "true"
+        },
+        {
+          "content": "well",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "So sánh nhất: the + adj-est hoặc the most + adj."
+    },
+    {
+      "id": "q-031",
+      "content": "I wish I ___ more time to finish the test.",
+      "options": [
+        {
+          "content": "have",
+          "isAnswer": "false"
+        },
+        {
+          "content": "had",
+          "isAnswer": "true"
+        },
+        {
+          "content": "will have",
+          "isAnswer": "false"
+        },
+        {
+          "content": "has",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Sau 'wish' dùng thì quá khứ đơn: 'had'."
+    },
+    {
+      "id": "q-032",
+      "content": "He said that he ___ busy the next day.",
+      "options": [
+        {
+          "content": "is",
+          "isAnswer": "false"
+        },
+        {
+          "content": "was",
+          "isAnswer": "false"
+        },
+        {
+          "content": "will be",
+          "isAnswer": "false"
+        },
+        {
+          "content": "would be",
+          "isAnswer": "true"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Câu gián tiếp: thì tương lai đơn chuyển thành would + V."
+    },
+    {
+      "id": "q-033",
+      "content": "The house ___ we bought last year is very beautiful.",
+      "options": [
+        {
+          "content": "who",
+          "isAnswer": "false"
+        },
+        {
+          "content": "whom",
+          "isAnswer": "false"
+        },
+        {
+          "content": "which",
+          "isAnswer": "true"
+        },
+        {
+          "content": "where",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "'Which' thay thế cho danh từ chỉ vật trong mệnh đề quan hệ."
+    },
+    {
+      "id": "q-034",
+      "content": "She is ___ than her sister.",
+      "options": [
+        {
+          "content": "tall",
+          "isAnswer": "false"
+        },
+        {
+          "content": "taller",
+          "isAnswer": "true"
+        },
+        {
+          "content": "the tallest",
+          "isAnswer": "false"
+        },
+        {
+          "content": "as tall",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "So sánh hơn: adj-er than."
+    },
+    {
+      "id": "q-035",
+      "content": "He didn't go to the cinema because he ___ his homework.",
+      "options": [
+        {
+          "content": "didn't finish",
+          "isAnswer": "false"
+        },
+        {
+          "content": "hasn't finished",
+          "isAnswer": "false"
+        },
+        {
+          "content": "hadn't finished",
+          "isAnswer": "true"
+        },
+        {
+          "content": "doesn't finish",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Hành động hoàn thành trước một hành động khác trong quá khứ dùng past perfect."
+    },
+    {
+      "id": "q-036",
+      "content": "She asked me if I ___ to the party.",
+      "options": [
+        {
+          "content": "come",
+          "isAnswer": "false"
+        },
+        {
+          "content": "came",
+          "isAnswer": "false"
+        },
+        {
+          "content": "will come",
+          "isAnswer": "false"
+        },
+        {
+          "content": "would come",
+          "isAnswer": "true"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Câu gián tiếp: thì tương lai đơn chuyển thành would + V."
+    },
+    {
+      "id": "q-037",
+      "content": "The test was ___ difficult that nobody could finish it.",
+      "options": [
+        {
+          "content": "so",
+          "isAnswer": "false"
+        },
+        {
+          "content": "such",
+          "isAnswer": "false"
+        },
+        {
+          "content": "too",
+          "isAnswer": "false"
+        },
+        {
+          "content": "very",
+          "isAnswer": "true"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Cấu trúc: so + adj + that."
+    },
+    {
+      "id": "q-038",
+      "content": "He is interested ___ learning English.",
+      "options": [
+        {
+          "content": "in",
+          "isAnswer": "true"
+        },
+        {
+          "content": "on",
+          "isAnswer": "false"
+        },
+        {
+          "content": "at",
+          "isAnswer": "false"
+        },
+        {
+          "content": "to",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Interested + in + V-ing."
+    },
+    {
+      "id": "q-039",
+      "content": "She is the most intelligent student ___ the class.",
+      "options": [
+        {
+          "content": "of",
+          "isAnswer": "false"
+        },
+        {
+          "content": "in",
+          "isAnswer": "true"
+        },
+        {
+          "content": "on",
+          "isAnswer": "false"
+        },
+        {
+          "content": "at",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "So sánh nhất: the most + adj + in + nơi chốn."
+    },
+    {
+      "id": "q-040",
+      "content": "He didn't go to school yesterday, ___ he was sick.",
+      "options": [
+        {
+          "content": "because",
+          "isAnswer": "true"
+        },
+        {
+          "content": "although",
+          "isAnswer": "false"
+        },
+        {
+          "content": "so",
+          "isAnswer": "false"
+        },
+        {
+          "content": "but",
+          "isAnswer": "false"
+        }
+      ],
+      "level": "easy",
+      "explanation": "Because: bởi vì, chỉ nguyên nhân."
+    }
+  ],
+  "results": [
+    {
+      "id": "e77a",
+      "userId": "2",
+      "examId": "exam-003",
+      "score": 3.75,
+      "answers": [
+        {
+          "questionId": "q-013",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-014",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-015",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-016",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-017",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-018",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-019",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-020",
+          "selectedAnswer": 1
+        }
+      ],
+      "completedAt": "2025-07-04T04:16:38.283Z"
+    },
+    {
+      "id": "1202",
+      "userId": "1752569962582",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 3
+        }
+      ],
+      "completedAt": "2025-07-16T03:06:11.755Z"
+    },
+    {
+      "id": "4b30",
+      "userId": "1752569962582",
+      "examId": "50e9",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-015",
+          "selectedAnswer": 3
+        }
+      ],
+      "completedAt": "2025-07-16T07:13:06.659Z"
+    },
+    {
+      "id": "0974",
+      "userId": "1752569962582",
+      "examId": "ac10",
+      "score": 2.5,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-010",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-011",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-012",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-013",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-014",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-015",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-017",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-016",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-018",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-019",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-020",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-16T07:14:02.050Z"
+    },
+    {
+      "id": "afce",
+      "userId": "1752734961003",
+      "examId": "exam-001",
+      "score": 8.75,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 0
+        }
+      ],
+      "completedAt": "2025-07-17T07:23:27.711Z"
+    },
+    {
+      "id": "3228",
+      "userId": "1752734961003",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 3
+        }
+      ],
+      "completedAt": "2025-07-17T07:28:42.782Z"
+    },
+    {
+      "id": "1d97",
+      "userId": "1752734961003",
+      "examId": "exam-001",
+      "score": 8.75,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 0
+        }
+      ],
+      "completedAt": "2025-07-17T07:46:14.841Z"
+    },
+    {
+      "id": "de03",
+      "userId": "1752734961003",
+      "examId": "exam-002",
+      "score": 5.7142857142857135,
+      "answers": [
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-010",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-011",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-012",
+          "selectedAnswer": 2
+        }
+      ],
+      "completedAt": "2025-07-17T07:47:06.259Z"
+    },
+    {
+      "id": "7c47",
+      "userId": "1752734961003",
+      "examId": "exam-002",
+      "score": 7.1,
+      "answers": [
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-010",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-011",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-012",
+          "selectedAnswer": 2
+        }
+      ],
+      "completedAt": "2025-07-17T13:33:43.518Z"
+    },
+    {
+      "id": "5fc5",
+      "userId": "1752735423844",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-17T13:36:26.279Z"
+    },
+    {
+      "id": "5823",
+      "userId": "1752735423844",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-17T13:41:06.077Z"
+    },
+    {
+      "id": "1bad",
+      "userId": "1752735423844",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-17T14:55:46.909Z"
+    },
+    {
+      "id": "24c4",
+      "userId": "1752735423844",
+      "examId": "50e9",
+      "score": 5.3,
+      "answers": [
+        {
+          "questionId": "q-015",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "1186",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "6efd",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-019",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-018",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-017",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T03:48:54.596Z"
+    },
+    {
+      "id": "463a",
+      "userId": "1752735423844",
+      "examId": "exam-001",
+      "score": 6.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 2
+        }
+      ],
+      "completedAt": "2025-07-18T03:51:23.510Z"
+    },
+    {
+      "id": "b34b",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 6.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": 2
+        }
+      ],
+      "completedAt": "2025-07-18T07:00:02.253Z"
+    },
+    {
+      "id": "73ce",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:00:56.907Z"
+    },
+    {
+      "id": "5e33",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:01:44.790Z"
+    },
+    {
+      "id": "5939",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:12:22.240Z"
+    },
+    {
+      "id": "ac60",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:12:28.922Z"
+    },
+    {
+      "id": "45da",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:12:36.106Z"
+    },
+    {
+      "id": "2611",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:12:42.677Z"
+    },
+    {
+      "id": "9411",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-005",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:12:48.843Z"
+    },
+    {
+      "id": "67fb",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:14:40.729Z"
+    },
+    {
+      "id": "31ad",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-002",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 3
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:15:54.311Z"
+    },
+    {
+      "id": "74cc",
+      "userId": "1752811662714",
+      "examId": "exam-001",
+      "score": 1.3,
+      "answers": [
+        {
+          "questionId": "q-001",
+          "selectedAnswer": 1
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:20:48.880Z"
+    },
+    {
+      "id": "72d7",
+      "userId": "1752811662714",
+      "examId": "50e9",
+      "score": 0.7,
+      "answers": [
+        {
+          "questionId": "q-004",
+          "selectedAnswer": 0
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-018",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-019",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-015",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "6efd",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "1186",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-017",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:22:36.396Z"
+    },
+    {
+      "id": "7fb7",
+      "userId": "1752811662714",
+      "examId": "50e9",
+      "score": 0.7,
+      "answers": [
+        {
+          "questionId": "1186",
+          "selectedAnswer": 2
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-018",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-009",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-015",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "6efd",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-019",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-017",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:22:57.493Z"
+    },
+    {
+      "id": "4ca6",
+      "userId": "2",
+      "examId": "exam-001",
+      "score": 0,
+      "answers": [
+        {
+          "questionId": "q-006",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-003",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-007",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-008",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-001",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-005",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-004",
+          "selectedAnswer": null
+        },
+        {
+          "questionId": "q-002",
+          "selectedAnswer": null
+        }
+      ],
+      "completedAt": "2025-07-18T07:31:37.709Z"
+    }
+  ]
+}
